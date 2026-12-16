@@ -133,7 +133,7 @@
 ## ୨୧ Contribution Activity
 
 <p align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Anusha-2005&bg_color=201A23&color=F2E9E4&line=C06C84&point=C06C84&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
+  <img width="96%" src="https://ghchart.rshah.org/C06C84/Anusha-2005" alt="GitHub contribution activity chart in burgundy rose"/> 
 </p>
 
 ---
