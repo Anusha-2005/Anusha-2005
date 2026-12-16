@@ -20,8 +20,8 @@ jobs:
         with:
           github_user_name: Anusha-2005
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=C06C84&color_dots=F2E9E4,E8C7D0,C06C84,9B526C,6F354B
-            dist/github-contribution-grid-snake-dark.svg?color_snake=C06C84&color_dots=49313A,704454,986276,C06C84,F2E9E4
+            dist/github-contribution-grid-snake.svg?color_snake=%23C06C84&color_dots=%23F2E9E4,%23E8C7D0,%23C06C84,%239B526C,%236F354B
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23C06C84&color_dots=%2349313A,%23704454,%23986276,%23C06C84,%23F2E9E4
 
       - name: Publish contribution snake
         uses: crazy-max/ghaction-github-pages@v3.1.0
