@@ -138,15 +138,15 @@
 
 ---
 
-## ୨୧ Contribution Snake
+## ୨୧ The Code Trail
 
-<p align="center"><em>A little visual of my contribution journey 🐍</em></p>
+<p align="center"><em>Every commit leaves a trace. Here's my journey, one contribution at a time. ✨</em></p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anusha-2005/Anusha-2005/output/github-contribution-grid-snake-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anusha-2005/Anusha-2005/output/github-contribution-grid-snake.svg"/>
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Anusha-2005/Anusha-2005/output/github-contribution-grid-snake.svg"/>
+    <img alt="Animated visual of my GitHub contribution journey" src="https://raw.githubusercontent.com/Anusha-2005/Anusha-2005/output/github-contribution-grid-snake.svg"/>
   </picture>
 </p>
 
