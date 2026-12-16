@@ -29,23 +29,40 @@
 
 <table>
   <tr>
-    <td width="60%" valign="middle">
-      <p><strong>✦ WHAT KEEPS ME BUILDING</strong></p>
-      <p>🧩 &nbsp; I enjoy connecting data, AI, and useful applications.</p>
-      <p>🤖 &nbsp; Currently having fun with machine learning and RAG projects.</p>
-      <p>🛠️ &nbsp; I like taking projects from a rough idea to a working build.</p>
-      <p>🎨 &nbsp; I care about the details — clean interfaces, thoughtful design, and a little personality.</p>
-      <p>☕ &nbsp; Usually learning something new or figuring out how to make an idea better.</p>
-      <br/>
-      <p><strong>THINGS I LOVE BUILDING</strong></p>
-      <p>
-        <img src="https://img.shields.io/badge/AI--powered_tools-8F465B?style=flat-square&labelColor=17151A" alt="AI-powered tools"/>
-        <img src="https://img.shields.io/badge/Data_projects-8F465B?style=flat-square&labelColor=17151A" alt="Data projects"/>
-        <img src="https://img.shields.io/badge/Full--stack_apps-8F465B?style=flat-square&labelColor=17151A" alt="Full-stack apps"/>
-      </p>
+    <td width="58%" valign="top">
+      <table>
+        <tr>
+          <td width="12%" align="center"><strong>01</strong></td>
+          <td><strong>🧩 CONNECT THE DOTS</strong><br/>I enjoy connecting data, AI, and useful applications.</td>
+        </tr>
+        <tr>
+          <td align="center"><strong>02</strong></td>
+          <td><strong>🤖 EXPLORE THE UNKNOWN</strong><br/>Currently having fun with machine learning and RAG projects.</td>
+        </tr>
+        <tr>
+          <td align="center"><strong>03</strong></td>
+          <td><strong>🛠️ MAKE IT REAL</strong><br/>I like taking projects from a rough idea to a working build.</td>
+        </tr>
+        <tr>
+          <td align="center"><strong>04</strong></td>
+          <td><strong>🎨 SWEAT THE DETAILS</strong><br/>I care about the details — clean interfaces, thoughtful design, and a little personality.</td>
+        </tr>
+        <tr>
+          <td align="center"><strong>05</strong></td>
+          <td><strong>☕ STAY CURIOUS</strong><br/>Usually learning something new or figuring out how to make an idea better.</td>
+        </tr>
+      </table>
     </td>
-    <td width="40%" align="center" valign="middle">
+    <td width="42%" align="center" valign="middle">
       <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Developer coding animation"/>
+      <br/>
+      <sub><strong>MY CREATIVE CORNER</strong></sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/01-AI--powered_tools-8F465B?style=for-the-badge&labelColor=17151A" alt="AI-powered tools"/>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/02-Data_projects-8F465B?style=for-the-badge&labelColor=17151A" alt="Data projects"/>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/03-Full--stack_apps-8F465B?style=for-the-badge&labelColor=17151A" alt="Full-stack apps"/>
     </td>
   </tr>
 </table>
