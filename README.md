@@ -164,9 +164,12 @@
 
 ---
 
-<p align="center"><em>"Great things are done by a series of small things brought together."</em><br/><strong>— Vincent van Gogh</strong></p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=18&duration=3500&pause=1200&color=C06C84&center=true&vCenter=true&width=700&lines=Turning+curiosity+into+code.;Building+ideas+into+impact.;Learning%2C+creating%2C+and+growing+every+day." alt="Animated closing message"/>
+</p>
 
 <p align="center"><strong>Thanks for visiting! Keep building, learning, and growing. ✨</strong></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:201A23,50:C06C84,100:F2E9E4&height=3&section=footer" width="80%" alt="Burgundy rose animated-style divider"/></p>
 
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F2E9E4,50:C06C84,100:201A23&height=150&section=footer&animation=fadeIn" alt="Burgundy rose and ivory footer"/>
