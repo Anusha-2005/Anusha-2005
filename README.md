@@ -8,7 +8,7 @@
 <h1 align="center">Hey there, I'm Anusha 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=C06C84&center=true&vCenter=true&width=720&lines=Computer+Science+Engineering+Student;Data+Engineering+%26+AI+Developer;AI%2FML+Practitioner;Full-Stack+Developer;Building+useful+things+with+code+%E2%9C%A8" alt="Animated introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=C06C84&center=true&vCenter=true&width=720&lines=Computer+Science+Engineering+Student;Data+Engineering+for+AI;AI%2FML+%26+Machine+Learning;Full-Stack+Developer;Building+useful+things+with+code+%E2%9C%A8" alt="Animated introduction"/>
 </p>
 
 <p align="center">
@@ -26,9 +26,10 @@
 <table>
   <tr>
     <td width="65%" valign="middle">
-      <p>I'm a Computer Science Engineering student building intelligent, data-driven applications and creating practical solutions to real-world problems.</p>
+      <p>I'm a Computer Science Engineering student at K L University, focused on Data Engineering for AI and building intelligent, data-driven applications.</p>
       <ul>
-        <li>🎓 B.Tech in Computer Science Engineering</li>
+        <li>🎓 B.Tech in Computer Science Engineering · K L University</li>
+        <li>🏅 CGPA: 9.43/10</li>
         <li>🧠 Focused on Data Engineering for AI</li>
         <li>🤖 Building with AI, machine learning, and RAG systems</li>
         <li>📊 Focused on data analytics and engineering</li>
@@ -64,7 +65,7 @@
 
 <p align="center"><strong>AI / ML & Data</strong></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=light" alt="Machine learning tools"/>
+  <img src="https://skillicons.dev/icons?i=sklearn&theme=light" alt="Scikit-learn"/>
   <br/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
@@ -118,10 +119,21 @@
 
 ---
 
+## ୨୧ Certifications
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Microsoft-Azure_Fundamentals_(AZ--900)-C06C84?style=flat-square&logo=microsoftazure&logoColor=white" alt="Microsoft Azure Fundamentals AZ-900"/>
+  <img src="https://img.shields.io/badge/MongoDB-Associate_Developer-C06C84?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB Associate Developer"/>
+  <img src="https://img.shields.io/badge/Salesforce-AI_Associate-C06C84?style=flat-square&logo=salesforce&logoColor=white" alt="Salesforce AI Associate"/>
+  <img src="https://img.shields.io/badge/Cambridge-English_B2-C06C84?style=flat-square&logo=cambridge&logoColor=white" alt="Cambridge English B2"/>
+</p>
+
+---
+
 ## ୨୧ GitHub Statistics
 
 <p align="center">
-  <img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anusha-2005&layout=compact&hide_border=true&bg_color=0D1117&title_color=C06C84&text_color=F2E9E4&langs_count=8" alt="Most used languages"/>
+  <img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anusha-2005&layout=compact&hide_border=true&bg_color=201A23&title_color=C06C84&text_color=F2E9E4&langs_count=8" alt="Most used languages"/>
 </p>
 
 ## ୨୧ Contribution Streak
