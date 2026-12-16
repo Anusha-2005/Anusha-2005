@@ -29,17 +29,22 @@
 
 <table>
   <tr>
-    <td width="62%" valign="middle">
-      <ul>
-        <li>🧩 I enjoy connecting data, AI, and useful applications.</li>
-        <li>🤖 Currently having fun with machine learning and RAG projects.</li>
-        <li>🛠️ I like taking projects from a rough idea to a working build.</li>
-        <li>🎨 I care about the details — clean interfaces, thoughtful design, and a little personality.</li>
-        <li>☕ Usually learning something new or figuring out how to make an idea better.</li>
-      </ul>
-      <p><strong>Things I love building:</strong> AI-powered tools · Data projects · Full-stack apps</p>
+    <td width="60%" valign="middle">
+      <p><strong>✦ WHAT KEEPS ME BUILDING</strong></p>
+      <p>🧩 &nbsp; I enjoy connecting data, AI, and useful applications.</p>
+      <p>🤖 &nbsp; Currently having fun with machine learning and RAG projects.</p>
+      <p>🛠️ &nbsp; I like taking projects from a rough idea to a working build.</p>
+      <p>🎨 &nbsp; I care about the details — clean interfaces, thoughtful design, and a little personality.</p>
+      <p>☕ &nbsp; Usually learning something new or figuring out how to make an idea better.</p>
+      <br/>
+      <p><strong>THINGS I LOVE BUILDING</strong></p>
+      <p>
+        <img src="https://img.shields.io/badge/AI--powered_tools-8F465B?style=flat-square&labelColor=17151A" alt="AI-powered tools"/>
+        <img src="https://img.shields.io/badge/Data_projects-8F465B?style=flat-square&labelColor=17151A" alt="Data projects"/>
+        <img src="https://img.shields.io/badge/Full--stack_apps-8F465B?style=flat-square&labelColor=17151A" alt="Full-stack apps"/>
+      </p>
     </td>
-    <td width="38%" align="center" valign="middle">
+    <td width="40%" align="center" valign="middle">
       <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Developer coding animation"/>
     </td>
   </tr>
