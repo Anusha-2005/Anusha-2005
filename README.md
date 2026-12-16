@@ -121,8 +121,7 @@
 ## ୨୧ GitHub Statistics
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Anusha-2005&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0" alt="GitHub statistics"/>
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anusha-2005&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0&langs_count=8" alt="Most used languages"/>
+  <img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anusha-2005&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0&langs_count=8" alt="Most used languages"/>
 </p>
 
 ## ୨୧ Contribution Streak
