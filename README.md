@@ -8,7 +8,7 @@
 <h1 align="center">Hey there, I'm Anusha 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=C06C84&center=true&vCenter=true&width=720&lines=Computer+Science+Engineering+Student;Data+Engineering+for+AI;AI%2FML+%26+Machine+Learning;Full-Stack+Developer;Building+useful+things+with+code+%E2%9C%A8" alt="Animated introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=C06C84&center=true&vCenter=true&width=720&lines=Turning+ideas+into+code;Building+with+data+%26+AI;Experimenting+with+RAG+%26+ML;Creating+full-stack+projects;Always+curious%2C+always+building+%E2%9C%A8" alt="Animated introduction"/>
 </p>
 
 <p align="center">
@@ -21,24 +21,25 @@
 
 ---
 
-## ୨୧ About Me
+## ୨୧ A Little About Me
+
+<p align="center">
+  <em>Part curious mind, part builder — happiest when an idea turns into something people can actually use.</em>
+</p>
 
 <table>
   <tr>
-    <td width="65%" valign="middle">
-      <p>I'm a Computer Science Engineering student at K L University, focused on Data Engineering for AI and building intelligent, data-driven applications.</p>
+    <td width="62%" valign="middle">
       <ul>
-        <li>🎓 B.Tech in Computer Science Engineering · K L University</li>
-        <li>🏅 CGPA: 9.43/10</li>
-        <li>🧠 Focused on Data Engineering for AI</li>
-        <li>🤖 Building with AI, machine learning, and RAG systems</li>
-        <li>📊 Focused on data analytics and engineering</li>
-        <li>💻 Building full-stack applications and practical tools</li>
-        <li>🌱 Driven by curiosity, problem-solving, and continuous improvement</li>
+        <li>🧩 I enjoy connecting data, AI, and useful applications.</li>
+        <li>🤖 Currently having fun with machine learning and RAG projects.</li>
+        <li>🛠️ I like taking projects from a rough idea to a working build.</li>
+        <li>🎨 I care about the details — clean interfaces, thoughtful design, and a little personality.</li>
+        <li>☕ Usually learning something new or figuring out how to make an idea better.</li>
       </ul>
-      <p><strong>Core focus:</strong> Data Engineering · AI/ML · Full-Stack Development</p>
+      <p><strong>Things I love building:</strong> AI-powered tools · Data projects · Full-stack apps</p>
     </td>
-    <td width="35%" align="center" valign="middle">
+    <td width="38%" align="center" valign="middle">
       <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Developer coding animation"/>
     </td>
   </tr>
@@ -85,13 +86,13 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🛍️ Shoplytics AI Analyst</h3>
-      <p>AI-powered e-commerce analytics tooling designed to turn business data into actionable insights.</p>
+      <p>Turning e-commerce data into clear insights with a collection of practical analytics tools.</p>
       <p><sub>Python · Pandas · Data Analytics</sub></p>
       <a href="https://github.com/Anusha-2005/Shoplytics-">View repository →</a>
     </td>
     <td width="50%" valign="top">
       <h3>🤖 RAG Dataset Chatbot</h3>
-      <p>A retrieval-augmented college FAQ chatbot grounded in a curated dataset, with semantic search and generated answers.</p>
+      <p>A dataset-grounded college FAQ assistant that finds relevant information and answers questions using retrieval-augmented generation.</p>
       <p><sub>Python · Streamlit · FAISS · Sentence Transformers · Gemini</sub></p>
       <a href="https://github.com/Anusha-2005/RAG-Dataset-Chatbot">View repository →</a>
     </td>
@@ -99,7 +100,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3>☁️ CloudOps Sentinel</h3>
-      <p>A full-stack MERN application showcasing end-to-end development, API integration, and cloud-ready workflows.</p>
+      <p>A hands-on MERN project exploring full-stack workflows, API integration, and cloud-inspired tooling.</p>
       <p><sub>MongoDB · Express · React · Node.js</sub></p>
       <a href="https://github.com/Anusha-2005/CloudOps-Sentinel">View repository →</a>
     </td>
@@ -117,16 +118,6 @@
   <a href="https://portfolio-flax-beta-e9im797hmn.vercel.app/"><img src="https://img.shields.io/badge/Visit_My_Portfolio-F2E9E4?style=for-the-badge&logo=vercel&logoColor=201A23" alt="Portfolio"/></a>
 </p>
 
----
-
-## ୨୧ Certifications
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Microsoft-Azure_Fundamentals_(AZ--900)-C06C84?style=flat-square&logo=microsoftazure&logoColor=white" alt="Microsoft Azure Fundamentals AZ-900"/>
-  <img src="https://img.shields.io/badge/MongoDB-Associate_Developer-C06C84?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB Associate Developer"/>
-  <img src="https://img.shields.io/badge/Salesforce-AI_Associate-C06C84?style=flat-square&logo=salesforce&logoColor=white" alt="Salesforce AI Associate"/>
-  <img src="https://img.shields.io/badge/Cambridge-English_B2-C06C84?style=flat-square&logo=cambridge&logoColor=white" alt="Cambridge English B2"/>
-</p>
 
 ---
 
