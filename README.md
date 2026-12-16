@@ -133,7 +133,7 @@
 ## ୨୧ Contribution Activity
 
 <p align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Anusha-2005&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&area_color=C06C84&hide_border=true" alt="GitHub contribution activity graph"/>
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Anusha-2005&bg_color=201A23&color=F2E9E4&line=C06C84&point=F2E9E4&area=true&area_color=C06C84&hide_border=true&custom_title=Contribution%20Journey" alt="GitHub contribution activity graph"/>
 </p>
 
 ---
@@ -144,8 +144,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anusha-2005/Anusha-2005/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anusha-2005/Anusha-2005/output/github-contribution-grid-snake.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anusha-2005/Anusha-2005/output/github-contribution-grid-snake-dark.svg?v=burgundy-rose-2"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anusha-2005/Anusha-2005/output/github-contribution-grid-snake.svg?v=burgundy-rose-2"/>
     <img alt="Animated visual of my GitHub contribution journey" src="https://raw.githubusercontent.com/Anusha-2005/Anusha-2005/output/github-contribution-grid-snake.svg"/>
   </picture>
 </p>
