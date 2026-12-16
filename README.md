@@ -124,6 +124,25 @@
 
 ---
 
+## ୨୧ Explore My Portfolio
+
+<p align="center">
+  <em>A closer look at the things I build, the ideas I explore, and the projects I bring to life.</em>
+</p>
+
+<p align="center">
+  <a href="https://portfolio-flax-beta-e9im797hmn.vercel.app/">
+    <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-Visit%20Website-C06C84?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore my portfolio website"/>
+  </a>
+</p>
+
+<p align="center">
+  <strong>Projects · Technical skills · Creative builds · My developer journey</strong>
+</p>
+
+
+---
+
 ## ୨୧ GitHub Statistics
 
 <p align="center">
