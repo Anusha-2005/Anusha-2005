@@ -61,7 +61,7 @@
 
 <p align="center"><strong>Backend & Databases</strong></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi,mongodb,mysql,postgres&theme=light" alt="Backend and database technologies"/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi,mongodb,mysql&theme=light" alt="Backend and database technologies"/>
 </p>
 
 <p align="center"><strong>AI / ML & Data</strong></p>
@@ -71,11 +71,14 @@
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
   <img src="https://img.shields.io/badge/FAISS-1877F2?style=flat-square&logo=meta&logoColor=white" alt="FAISS"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/Sentence_Transformers-333333?style=flat-square&logo=huggingface&logoColor=yellow" alt="Sentence Transformers"/>
+  <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API"/>
 </p>
 
 <p align="center"><strong>Cloud, DevOps & Tools</strong></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,azure,docker,github,git,linux,postman,vscode,figma&theme=light" alt="Cloud and developer tools"/>
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,github,git,githubactions,linux,postman,vscode&theme=light" alt="Cloud and developer tools"/>
 </p>
 
 ---
