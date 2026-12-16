@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Welcome to my GitHub</title>
+  <desc id="desc">Charcoal and burgundy banner with an ivory greeting.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17151A"/>
+      <stop offset="0.58" stop-color="#49313A"/>
+      <stop offset="1" stop-color="#8F465B"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8F465B" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#E9E3DE" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#8F465B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="22" fill="url(#bg)"/>
+  <circle cx="1030" cy="40" r="190" fill="#E9E3DE" opacity=".045"/>
+  <circle cx="1100" cy="210" r="130" fill="#8F465B" opacity=".24"/>
+  <path d="M0 210 C260 145 430 300 720 205 S1050 150 1200 205" fill="none" stroke="#E9E3DE" stroke-opacity=".12" stroke-width="2"/>
+  <path d="M0 225 H1200" stroke="url(#line)" stroke-width="2"/>
+  <text x="600" y="116" text-anchor="middle" fill="#E9E3DE" font-family="Segoe UI,Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="1">WELCOME TO MY GITHUB</text>
+  <text x="600" y="164" text-anchor="middle" fill="#E9E3DE" opacity=".88" font-family="Segoe UI,Arial,sans-serif" font-size="21" letter-spacing="4">ANUSHA · BUILDING WITH DATA &amp; AI</text>
+</svg>
