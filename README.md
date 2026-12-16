@@ -1,20 +1,20 @@
 <!-- ===================== HERO ===================== -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:201A23,50:C06C84,100:F2E9E4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=42&fontColor=F2E9E4&animation=fadeIn&fontAlignY=35"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:201A23,50:C06C84,100:F2E9E4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=42&fontColor=F2E9E4&animation=fadeIn&fontAlignY=35"/>
-  <img width="100%" alt="Burgundy rose and ivory GitHub banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:201A23,50:C06C84,100:F2E9E4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=42&fontColor=F2E9E4&animation=fadeIn&fontAlignY=35"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:17151A,50:8F465B,100:E9E3DE&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=42&fontColor=E9E3DE&animation=fadeIn&fontAlignY=35"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:17151A,50:8F465B,100:E9E3DE&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=42&fontColor=E9E3DE&animation=fadeIn&fontAlignY=35"/>
+  <img width="100%" alt="Burgundy rose and ivory GitHub banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:17151A,50:8F465B,100:E9E3DE&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=42&fontColor=E9E3DE&animation=fadeIn&fontAlignY=35"/>
 </picture>
 
 <h1 align="center">Hey there, I'm Anusha 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=C06C84&center=true&vCenter=true&width=720&lines=Turning+ideas+into+code;Building+with+data+%26+AI;Experimenting+with+RAG+%26+ML;Creating+full-stack+projects;Always+curious%2C+always+building+%E2%9C%A8" alt="Animated introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=8F465B&center=true&vCenter=true&width=720&lines=Turning+ideas+into+code;Building+with+data+%26+AI;Experimenting+with+RAG+%26+ML;Creating+full-stack+projects;Always+curious%2C+always+building+%E2%9C%A8" alt="Animated introduction"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Anusha-2005"><img src="https://img.shields.io/github/followers/Anusha-2005?style=for-the-badge&logo=github&label=Followers&color=C06C84&labelColor=201A23" alt="GitHub followers"/></a>
-  <a href="https://github.com/Anusha-2005?tab=repositories"><img src="https://img.shields.io/github/stars/Anusha-2005?affiliations=OWNER&style=for-the-badge&logo=github&label=Stars&color=C06C84&labelColor=201A23" alt="GitHub stars"/></a>
-  <img src="https://komarev.com/ghpvc/?username=Anusha-2005&style=for-the-badge&color=C06C84&label=PROFILE+VIEWS" alt="Profile views"/>
+  <a href="https://github.com/Anusha-2005"><img src="https://img.shields.io/github/followers/Anusha-2005?style=for-the-badge&logo=github&label=Followers&color=8F465B&labelColor=17151A" alt="GitHub followers"/></a>
+  <a href="https://github.com/Anusha-2005?tab=repositories"><img src="https://img.shields.io/github/stars/Anusha-2005?affiliations=OWNER&style=for-the-badge&logo=github&label=Stars&color=8F465B&labelColor=17151A" alt="GitHub stars"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Anusha-2005&style=for-the-badge&color=8F465B&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
 <p align="center"><em>Curious mind. Creative builder. Turning ideas into practical technology.</em></p>
@@ -117,8 +117,8 @@
 </table>
 
 <p align="center">
-  <a href="https://github.com/Anusha-2005?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Repositories-C06C84?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/></a>
-  <a href="https://portfolio-flax-beta-e9im797hmn.vercel.app/"><img src="https://img.shields.io/badge/Visit_My_Portfolio-F2E9E4?style=for-the-badge&logo=vercel&logoColor=201A23" alt="Portfolio"/></a>
+  <a href="https://github.com/Anusha-2005?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Repositories-8F465B?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/></a>
+  <a href="https://portfolio-flax-beta-e9im797hmn.vercel.app/"><img src="https://img.shields.io/badge/Visit_My_Portfolio-E9E3DE?style=for-the-badge&logo=vercel&logoColor=17151A" alt="Portfolio"/></a>
 </p>
 
 
@@ -132,7 +132,7 @@
 
 <p align="center">
   <a href="https://portfolio-flax-beta-e9im797hmn.vercel.app/">
-    <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-Visit%20Website-C06C84?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore my portfolio website"/>
+    <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-Visit%20Website-8F465B?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore my portfolio website"/>
   </a>
 </p>
 
@@ -146,19 +146,19 @@
 ## ୨୧ GitHub Statistics
 
 <p align="center">
-  <img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anusha-2005&layout=compact&hide_border=true&bg_color=201A23&title_color=C06C84&text_color=F2E9E4&langs_count=8" alt="Most used languages"/>
+  <img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anusha-2005&layout=compact&hide_border=true&bg_color=17151A&title_color=8F465B&text_color=E9E3DE&langs_count=8" alt="Most used languages"/>
 </p>
 
 ## ୨୧ Contribution Streak
 
 <p align="center">
-  <img width="80%" src="https://streak-stats.demolab.com?user=Anusha-2005&hide_border=true&background=201A23&stroke=C06C84&ring=C06C84&fire=C06C84&currStreakLabel=F2E9E4&sideLabels=C06C84&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=F2E9E4" alt="GitHub contribution streak"/>
+  <img width="80%" src="https://streak-stats.demolab.com?user=Anusha-2005&hide_border=true&background=17151A&stroke=8F465B&ring=8F465B&fire=8F465B&currStreakLabel=E9E3DE&sideLabels=8F465B&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=E9E3DE" alt="GitHub contribution streak"/>
 </p>
 
 ## ୨୧ Contribution Activity
 
 <p align="center">
-  <img width="96%" src="https://ghchart.rshah.org/C06C84/Anusha-2005" alt="GitHub contribution activity chart in burgundy rose"/> 
+  <img width="96%" src="https://ghchart.rshah.org/8F465B/Anusha-2005" alt="GitHub contribution activity chart in burgundy rose"/> 
 </p>
 
 ---
@@ -184,18 +184,18 @@
 <p align="center">Always happy to connect, collaborate, and build meaningful technology. ✨</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/anusha-palaparthi-5517a034b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-C06C84?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/anusha-palaparthi-5517a034b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-8F465B?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=18&duration=3500&pause=1200&color=C06C84&center=true&vCenter=true&width=700&lines=Turning+curiosity+into+code.;Building+ideas+into+impact.;Learning%2C+creating%2C+and+growing+every+day." alt="Animated closing message"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=18&duration=3500&pause=1200&color=8F465B&center=true&vCenter=true&width=700&lines=Turning+curiosity+into+code.;Building+ideas+into+impact.;Learning%2C+creating%2C+and+growing+every+day." alt="Animated closing message"/>
 </p>
 
 <p align="center"><strong>Thanks for visiting! Keep building, learning, and growing. ✨</strong></p>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:201A23,50:C06C84,100:F2E9E4&height=3&section=footer" width="80%" alt="Burgundy rose animated-style divider"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:17151A,50:8F465B,100:E9E3DE&height=3&section=footer" width="80%" alt="Burgundy rose animated-style divider"/></p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F2E9E4,50:C06C84,100:201A23&height=150&section=footer&animation=fadeIn" alt="Burgundy rose and ivory footer"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:E9E3DE,50:8F465B,100:17151A&height=150&section=footer&animation=fadeIn" alt="Burgundy rose and ivory footer"/>
 </p>
