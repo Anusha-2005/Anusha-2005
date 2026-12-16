@@ -8,7 +8,7 @@
 <h1 align="center">Hey there, I'm Anusha 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=EF93C4&center=true&vCenter=true&width=720&lines=Computer+Science+Engineering+Student;Aspiring+Data+Engineer;AI%2FML+Enthusiast;Full-Stack+Developer;Building+useful+things+with+code+%E2%9C%A8" alt="Animated introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=EF93C4&center=true&vCenter=true&width=720&lines=Computer+Science+Engineering+Student;Data+Engineering+%26+AI+Developer;AI%2FML+Practitioner;Full-Stack+Developer;Building+useful+things+with+code+%E2%9C%A8" alt="Animated introduction"/>
 </p>
 
 <p align="center">
@@ -26,16 +26,16 @@
 <table>
   <tr>
     <td width="65%" valign="middle">
-      <p>I'm a Computer Science Engineering student interested in building intelligent, data-driven applications and solving real-world problems through technology.</p>
+      <p>I'm a Computer Science Engineering student building intelligent, data-driven applications and creating practical solutions to real-world problems.</p>
       <ul>
         <li>🎓 B.Tech in Computer Science Engineering</li>
         <li>🧠 Focused on Data Engineering for AI</li>
-        <li>🤖 Exploring AI, machine learning, and RAG systems</li>
-        <li>📊 Interested in data analytics and engineering</li>
+        <li>🤖 Building with AI, machine learning, and RAG systems</li>
+        <li>📊 Focused on data analytics and engineering</li>
         <li>💻 Building full-stack applications and practical tools</li>
-        <li>🌱 Learning continuously by experimenting and building</li>
+        <li>🌱 Driven by curiosity, problem-solving, and continuous improvement</li>
       </ul>
-      <p><strong>Currently exploring:</strong> Data Engineering · AI/ML · Full-Stack Development</p>
+      <p><strong>Core focus:</strong> Data Engineering · AI/ML · Full-Stack Development</p>
     </td>
     <td width="35%" align="center" valign="middle">
       <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Developer coding animation"/>
@@ -98,7 +98,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3>☁️ CloudOps Sentinel</h3>
-      <p>A full-stack MERN application demonstrating modern web development and cloud-oriented workflows.</p>
+      <p>A full-stack MERN application showcasing end-to-end development, API integration, and cloud-ready workflows.</p>
       <p><sub>MongoDB · Express · React · Node.js</sub></p>
       <a href="https://github.com/Anusha-2005/CloudOps-Sentinel">View repository →</a>
     </td>
@@ -157,7 +157,7 @@
 
 ## ୨୧ Let's Connect
 
-<p align="center">Open to connecting, collaborating, and learning together. 💗</p>
+<p align="center">Always happy to connect, collaborate, and build meaningful technology. 💗</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/anusha-palaparthi-5517a034b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
